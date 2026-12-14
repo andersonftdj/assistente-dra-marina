@@ -5,6 +5,9 @@
 *.key
 *.pem
 
+# Worktrees locais do Git
+.worktrees/
+
 # Arquivos do sistema
 Thumbs.db
 desktop.ini
